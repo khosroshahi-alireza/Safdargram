@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صفدرگرام</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="auth">
+  <h1>صفدرگرام 🔒</h1>
+  <p class="sub">پیام‌های شما سرتاسری رمزنگاری می‌شوند؛ حتی سرور هم نمی‌تواند آن‌ها را بخواند.</p>
+  <input id="u" placeholder="یوزرنیم (a-z، 0-9، _)" autocomplete="username" dir="ltr">
+  <input id="p" type="password" placeholder="رمز عبور (حداقل ۸ کاراکتر)" autocomplete="current-password" dir="ltr">
+  <div class="row"><button id="login">ورود</button><button id="register" class="alt">ثبت‌نام</button></div>
+  <p id="autherr" class="err"></p>
+  <p class="warn">رمز را فراموش کنید، پیام‌ها قابل بازیابی نیستند.</p>
+</section>
+<section id="app" hidden>
+  <aside>
+    <header><b id="me"></b><button id="logout" class="alt">خروج</button></header>
+    <form id="find"><input id="peer" placeholder="یوزرنیم مخاطب..." dir="ltr"><button>شروع</button></form>
+    <p id="finderr" class="err"></p>
+    <ul id="convs"></ul>
+  </aside>
+  <main>
+    <header id="title">یک گفتگو انتخاب کنید</header>
+    <div id="msgs"></div>
+    <form id="composer" hidden><input id="text" placeholder="پیام..." autocomplete="off"><button>ارسال</button></form>
+  </main>
+</section>
+<script src="app.js"></script>
+</body>
+</html>
