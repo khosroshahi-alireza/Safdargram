@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: safdargram
+    runtime: docker
+    plan: starter
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1
